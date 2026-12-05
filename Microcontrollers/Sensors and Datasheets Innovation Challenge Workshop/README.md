@@ -30,11 +30,11 @@ Participants will:
 
 | Time | Section | What you'll do |
 |---|---|---|
-| 0–5 min | [00 – Introduction](00-introduction.ipynb) | Sensors, signals, analog vs. digital, Arduino pins |
-| 5–13 min | [Activity 1 – Anatomy of a Datasheet](01-datasheet.ipynb) | Datasheet scavenger hunt + fill in a sensor spec card |
-| 13–20 min | [Activity 2 – Wire It Up](02-wiring.ipynb) | Connect the sensor using what the datasheet told you |
-| 20–35 min | [Activity 3 – Make It Talk](03-code.ipynb) | Read the sensor, convert to cm, test accuracy, build an obstacle alert |
-| 35–40 min | [Activity 4 – Is It Fit for Health?](04-reflection.ipynb) | Evaluate the sensor for real-world health applications |
+| 0–5 min | [00 – Introduction](00-introduction.md) | Sensors, signals, analog vs. digital, Arduino pins |
+| 5–13 min | [Activity 1 – Anatomy of a Datasheet](01-datasheet.md) | Datasheet scavenger hunt + fill in a sensor spec card |
+| 13–20 min | [Activity 2 – Wire It Up](02-wiring.md) | Connect the sensor using what the datasheet told you |
+| 20–35 min | [Activity 3 – Make It Talk](03-code.md) | Read the sensor, convert to cm, test accuracy, build an obstacle alert |
+| 35–40 min | [Activity 4 – Is It Fit for Health?](04-reflection.md) | Evaluate the sensor for real-world health applications |
 
 ## How to Use This Repo
 

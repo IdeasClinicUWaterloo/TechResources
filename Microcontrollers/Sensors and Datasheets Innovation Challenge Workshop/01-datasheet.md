@@ -1,6 +1,7 @@
 # Activity 1 – Anatomy of a Datasheet
 
 🎯 **Goal:** Find everything you need to wire and code the HC-SR04 by reading its datasheet.
+
 ## What is a datasheet?
 
 A **datasheet** is a document written by the company that makes a part. It's the official instruction manual. Whenever you're unsure about a sensor, the answer is almost always in the datasheet.
@@ -16,6 +17,7 @@ The questions you'll almost always ask are:
 3. **How does it work?**
 4. **What does its output look like, and in what units?**
 5. **How do I turn that output into something useful?**
+
 ## The anatomy of a datasheet
 
 Most datasheets have sections like these, though names and order vary between manufacturers:
@@ -30,6 +32,7 @@ Most datasheets have sections like these, though names and order vary between ma
 | **Dimensions** | How big is it physically? | Mechanical drawing |
 
 > ⚠️ **"Absolute maximum ratings"** are the limits that will **damage** the part. They are *not* the values you should run it at!
+
 ## 🔍 Scavenger Hunt
 
 Open the HC-SR04 datasheet: [`datasheets/HC-SR04.pdf`](datasheets/HCSR04.pdf)
@@ -72,6 +75,7 @@ Values can differ slightly between manufacturers, so **trust your own datasheet*
 | 11 | About **3 mm** |
 
 </details>
+
 ## Reading the timing diagram
 
 The timing diagram is a picture of the signals over time. Read it from left to right:
@@ -83,6 +87,7 @@ The timing diagram is a picture of the signals over time. Read it from left to r
 2. **Sound burst:** The sensor sends out **8 pulses of ultrasound** at 40 kHz. You can't hear them, and you don't have to do anything here.
 3. **Echo:** The sensor sets the **Echo** pin **HIGH** and keeps it HIGH until the sound bounces back.
 4. **Your job:** Measure how long Echo stayed HIGH. **Longer pulse = farther object.**
+
 ## 🤔 Where does "÷ 58" come from?
 
 The datasheet gives you the number, but here's why it works:
@@ -92,6 +97,7 @@ The datasheet gives you the number, but here's why it works:
 - So, **1 cm away** takes: (2 × 1 cm) ÷ 0.0343 cm/µs ≈ **58 µs**
 
 That means every **58 µs** of echo time equals **1 cm** of distance. This is exactly what the datasheet means when it says the output is *proportional* to distance.
+
 ## Fill in your Sensor Spec Card
 
 Summarise everything on one card so you don't have to dig through the datasheet every time.
@@ -110,7 +116,6 @@ Summarise everything on one card so you don't have to dig through the datasheet 
 | Time between readings | |
 | Resolution | |
 
-➡️ **Next:** [Activity 2 – Wire It Up](02-wiring.ipynb)
 ## 🤔 What if you were using a 3.3 V board?
 
 Datasheets don't just help you with the **sensor**. Your **microcontroller** has a datasheet too, and you need *both* to connect things safely.
@@ -131,3 +136,5 @@ Now look back at the HC-SR04 datasheet. The **Echo** pin sends back a **5 V** si
 - ⚠️ **On a 3.3 V board (like an ESP32):** a 5 V signal is *more* than the pin can handle, and it could damage the board over time. You'd need to lower the signal first, for example with two resistors set up as a **voltage divider**.
 
 > 🔑 **The lesson:** Before connecting anything, check **two** datasheets: one for what the sensor *sends out*, and one for what the microcontroller can *take in*. If they don't match, you need to fix that before you plug in.
+
+➡️ **Next:** [Activity 2 – Wire It Up](02-wiring.md)

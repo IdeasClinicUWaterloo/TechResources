@@ -50,6 +50,7 @@ Go through this list with your group:
 - [ ] The sensor's "eyes" face **outward**, with nothing right in front of them
 
 ✔️ All good? **Plug in the USB cable.** Nothing visible will happen yet, because the sensor waits for instructions from your code.
+
 ## If something seems wrong - Troubleshoot
 
 | Problem | Likely cause |
@@ -58,4 +59,4 @@ Go through this list with your group:
 | Arduino's power light goes off when plugged in | Short circuit: 5V is touching GND somewhere |
 | Not sure which pin is which | Look at the tiny labels printed on the sensor's board, next to the pins |
 
-➡️ **Next:** [Activity 3 – Make It Talk](03-code.ipynb)
+➡️ **Next:** [Activity 3 – Make It Talk](03-code.md)

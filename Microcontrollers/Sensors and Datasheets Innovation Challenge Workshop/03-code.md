@@ -1,6 +1,7 @@
 # Activity 3 – Make It Talk
 
 🎯 **Goal:** Program the Arduino to read the sensor, turn its signal into centimetres using the datasheet, test how accurate it really is, and make it do something useful.
+
 ## Arduino code in 60 seconds
 
 Every Arduino program (called a **sketch**) has two main parts:
@@ -20,6 +21,7 @@ Three rules to remember:
 - Lines that **do something** end with a semicolon `;`
 - Anything after `//` is a **comment**: a note for humans that the Arduino ignores
 - Spelling and capital letters **matter**: `pinMode` works, `PinMode` doesn't
+
 ## Step 1: Read the raw signal
 
 1. Open the Arduino IDE and go to **File → New Sketch**.
@@ -78,6 +80,7 @@ void loop() {
 🤔 **Question:** You're seeing numbers like `1160`. *1160 what?*
 
 > This is the key lesson: **a sensor's raw output is usually not in the units you want.** The datasheet tells you how to convert it.
+
 ## Step 2: Convert to centimetres (fill in the blanks)
 
 Now we'll use the datasheet to turn microseconds into centimetres.
@@ -152,6 +155,7 @@ const int   CYCLE_MS         = 60;    // wait at least 60 ms
 </details>
 
 ✅ **Check:** The Serial Monitor should now show `Distance: 23.4 cm` (or similar). Hold your hand very close (under 2 cm). What happens, and why?
+
 ## Step 3: Test accuracy & resolution
 
 **Let's test!** Use a ruler and a flat, hard object such as a book.
@@ -177,6 +181,7 @@ Now try these at about **20 cm**:
 - **Accuracy:** How close were the readings to the ruler? Is it within what the datasheet claims?
 - **Resolution:** Hold the book still. Do the decimals jump around? What's the smallest change you can reliably see?
 - **Why** might soft or angled surfaces give strange readings? (*Hint: think about where the echo goes.*)
+
 ## Step 4: Make it useful: an obstacle alert
 
 Numbers on a screen are nice, but sensors become powerful when they **trigger an action**. Let's build an **obstacle alert**, the kind of thing that could help someone with low vision.
@@ -278,6 +283,7 @@ void loop() {
 *Also saved as [`code/ultrasonic_solution/ultrasonic_solution.ino`](code/ultrasonic_solution/ultrasonic_solution.ino)*
 
 </details>
+
 ## Troubleshooting
 
 | Problem | Try this |
@@ -289,4 +295,4 @@ void loop() {
 | Readings jump around wildly | Point the sensor at a flat, hard surface. Make sure the wires aren't loose. |
 | Using PlatformIO? | Add `#include <Arduino.h>` as the first line of `src/main.cpp` |
 
-➡️ **Next:** [Activity 4 – Is It Fit for Health?](04-reflection.ipynb)
+➡️ **Next:** [Activity 4 – Is It Fit for Health?](04-reflection.md)

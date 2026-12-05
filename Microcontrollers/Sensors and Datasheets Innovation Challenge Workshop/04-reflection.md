@@ -1,9 +1,11 @@
 # Activity 4 – Is It Fit for Health?
 
 🎯 **Goal:** Use what you learned from the datasheet *and* your own tests to decide whether a sensor is suitable for a real health application.
+
 ## Why this matters
 
 A sensor that works on your desk might not work in someone's home. In health and aging care, a wrong reading can mean a missed fall or a false alarm at 3 a.m. **Choosing the right sensor starts with the datasheet and ends with testing in real conditions.**
+
 ## Evaluate the HC-SR04
 
 Pick **one** scenario with your group:
@@ -29,6 +31,7 @@ Rate the HC-SR04 for your scenario using evidence from the **datasheet** and you
 **Verdict:** ✅ Suitable / ⚠️ Suitable with changes / ❌ Not suitable
 
 **One-sentence reason:** ______________________________
+
 ## Would a different sensor be better?
 
 Compare with the other sensors featured in this workshop:
@@ -42,6 +45,7 @@ Compare with the other sensors featured in this workshop:
 | **Light** | Brightness | Making sure rooms are lit enough |
 
 🤔 For your scenario, which sensor would **you** pick, and what would you look for in **its** datasheet?
+
 ## Wrap-up: the process works for *every* sensor
 
 ```
