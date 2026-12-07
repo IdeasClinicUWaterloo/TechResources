@@ -1,4 +1,6 @@
 # Breadboarding Basics
+**Recommended Duration: 15 minutes**
+
 ## How a Breadboard Works 
 A breadboard is a prototyping tool used for building and testing circuits without the need for soldering. It consists of rows and columns of conductive strips underneath a plastic surface with holes, allowing you to easily insert components and wires to form electrical connections. A typical breadboard is divided into two main areas: the power rails and the terminal strips.
 
