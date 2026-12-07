@@ -4,6 +4,8 @@ Microcontrollers are small one-chip computers that are at the core of much of to
 
 Once you are finished with this workshop, you can move on to the [Sensor and Datasheets Innovation Challenge Workshop](https://github.com/IdeasClinicUWaterloo/TechResources/blob/main/Microcontrollers/Sensors%20and%20Datasheets%20Innovation%20Challenge%20Workshop/README.md) where you will learn more about microcontrollers and specifically their application with sensors. 
 
+**Recommended Duration: 40 minutes**
+
 ## Required Materials 
 - 1 Push Button
 - 1 LED
