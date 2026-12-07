@@ -1,7 +1,5 @@
 # Activity 2 – Wire It Up
 
-⏱️ **About 7 minutes**
-
 🎯 **Goal:** Use the pin and voltage information from your datasheet to connect the HC-SR04 to the Arduino.
 
 > 🔌 **Safety first: unplug the USB cable while you wire.** Only plug it back in after you've checked your wiring.
