@@ -1,4 +1,6 @@
 # Meet the Microcontroller
+**Recommended Duration: 15 minutes**
+
 Now you will be programming the circuit in either Arduino IDE or the PlatformIO extension in VS Code. 
 
 When you open a blank sketch/file in Arduino IDE you will see the following skeleton: 
