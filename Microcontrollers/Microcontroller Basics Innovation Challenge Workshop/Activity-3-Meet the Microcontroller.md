@@ -155,5 +155,6 @@ Here are some extra challenges you can add onto the activity to improve the basi
 <div align="center">
   <a href="Activity-2-Breadboarding Basics.md">⬅ Previous</a> | 
   <a href="Activity-3-Meet the Microcontroller.md">⬆ Top</a> |
-  <a href="README.md">Back to beginning ➡</a>
+  <a href="README.md">Back to beginning ➡</a> |
+  <a href="https://github.com/IdeasClinicUWaterloo/TechResources/blob/main/Microcontrollers/Sensors%20and%20Datasheets%20Innovation%20Challenge%20Workshop/README.md">Sensors and Datasheets Workshop</a>
 </div>
